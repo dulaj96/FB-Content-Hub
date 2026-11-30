@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
+.DS_Store
+
+# Outputs (keep repo lightweight, posts data goes to public/data)
+output/
+dist/
+*.log

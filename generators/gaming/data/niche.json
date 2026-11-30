@@ -1,0 +1,59 @@
+{
+  "niche": "Video Games & Gaming Culture",
+  "audience": "English-speaking gamers (US/UK/CA/AU), ages 16-40, console & PC players",
+  "voice": "Exciting, gamer-centric, bold, enthusiastic. High energy, authentic community tone without corporate speak.",
+  "topics": [
+    "GTA 6 leaks & updates",
+    "PlayStation 5 & PS5 Pro news",
+    "Xbox & Game Pass announcements",
+    "PC gaming & Steam releases",
+    "Nintendo Switch 2 & Nintendo games",
+    "AAA game reviews & trailers",
+    "esports & major gaming tournament highlights",
+    "retro gaming & remakes",
+    "gaming hardware, GPUs & handhelds"
+  ],
+  "banned": [
+    "politics",
+    "unrelated tech hardware",
+    "mobile casino/gambling games",
+    "crypto/NFT game scams",
+    "spoilers presented without warning",
+    "toxic hate speech"
+  ],
+  "brand": {
+    "page_name": "GamePulse",
+    "handle": "@GamePulseHQ",
+    "primary_accent": "#A855F7",
+    "secondary_accent": "#EC4899",
+    "neon_green": "#22C55E",
+    "bg_dark": "#090514",
+    "text_light": "#FFFFFF",
+    "text_muted": "#A1A1AA"
+  },
+  "hashtags_pool": [
+    "#GamingNews",
+    "#GamerCommunity",
+    "#PS5",
+    "#Xbox",
+    "#PCGaming",
+    "#Steam",
+    "#NintendoSwitch",
+    "#GTA6",
+    "#GameTrailers",
+    "#VideoGames"
+  ],
+  "post_types": [
+    "game_news",
+    "trailer_drop",
+    "leak_rumor",
+    "game_review",
+    "gamer_poll",
+    "patch_update"
+  ],
+  "schedule_slots": {
+    "morning": { "utc_hour": 13, "post_type": "game_news" },
+    "noon": { "utc_hour": 17, "post_type": "trailer_drop" },
+    "evening": { "utc_hour": 0, "post_type": "leak_rumor" }
+  }
+}

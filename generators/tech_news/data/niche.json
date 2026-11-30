@@ -1,0 +1,58 @@
+{
+  "niche": "New technology",
+  "audience": "English-speaking tech-curious people, 18-45, not experts",
+  "voice": "Clear, exciting, simple language. Short sentences. No jargon without a quick explanation. Friendly, never clickbait-lies.",
+  "topics": [
+    "AI tools & models",
+    "new smartphones/gadgets",
+    "robotics",
+    "space tech",
+    "EVs & batteries",
+    "wearables",
+    "cybersecurity tips",
+    "productivity apps",
+    "science breakthroughs"
+  ],
+  "banned": [
+    "politics",
+    "medical claims",
+    "financial advice/crypto price hype",
+    "rumors presented as facts",
+    "adult content",
+    "anything unverifiable"
+  ],
+  "brand": {
+    "page_name": "Tech News",
+    "handle": "@TechNews",
+    "primary_accent": "#00F2FE",
+    "secondary_accent": "#4FACFE",
+    "bg_dark": "#0B0F19",
+    "text_light": "#FFFFFF",
+    "text_muted": "#94A3B8"
+  },
+  "hashtags_pool": [
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#FutureTech",
+    "#Innovation",
+    "#Gadgets",
+    "#Robotics",
+    "#ScienceBreakthrough",
+    "#TechTrends",
+    "#TechTips",
+    "#NewTech"
+  ],
+  "post_types": [
+    "breaking_news",
+    "explainer",
+    "tool_of_the_day",
+    "did_you_know",
+    "poll_question",
+    "tip_trick"
+  ],
+  "schedule_slots": {
+    "morning": { "utc_hour": 13, "post_type": "breaking_news" },
+    "noon": { "utc_hour": 17, "post_type": "tool_of_the_day" },
+    "evening": { "utc_hour": 0, "post_type": "explainer" }
+  }
+}
